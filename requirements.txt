@@ -4,3 +4,5 @@ mlflow
 streamlit
 pillow
 plotly
+pandas
+numpy
