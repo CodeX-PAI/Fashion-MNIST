@@ -3,3 +3,4 @@ torchvision
 mlflow
 streamlit
 pillow
+plotly
